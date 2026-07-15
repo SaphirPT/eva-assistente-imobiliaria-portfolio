@@ -23,6 +23,12 @@ Reduzir tarefas repetitivas no atendimento e transformar informação dispersa e
 
 Uma plataforma assistiva que combina automação, inteligência artificial e revisão humana.
 
+## Demonstração visual
+
+<img src="./assets/preview.png" alt="Interface principal da EVA Assistente Executiva" width="100%">
+
+> Ambiente de demonstração sem credenciais, chaves ou dados de clientes.
+
 ## Principais capacidades
 
 - Atendimento contextual
